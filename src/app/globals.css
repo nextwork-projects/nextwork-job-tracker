@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-accent: #FF4F00;
+  --font-archivo: 'Archivo', sans-serif;
+  --font-jetbrains: 'JetBrains Mono', monospace;
+}
+
+:root {
+  --accent: #FF4F00;
+}
+
+body {
+  font-family: var(--font-archivo);
+  background-color: #ffffff;
+  color: #000000;
+  cursor: crosshair;
+}
+
+::selection {
+  background: var(--accent);
+  color: white;
+}
+
+.mono {
+  font-family: var(--font-jetbrains);
+}
+
+.brutalist-border {
+  border: 3px solid #000000;
+}
+
+.brutalist-shadow {
+  box-shadow: 8px 8px 0px 0px #000000;
+}
+
+.brutalist-shadow-sm {
+  box-shadow: 4px 4px 0px 0px #000000;
+}
+
+.brutalist-shadow-active {
+  box-shadow: 2px 2px 0px 0px #000000;
+  transform: translate(2px, 2px);
+}
